@@ -1,0 +1,44 @@
+{
+  "test_companies": [
+    {
+      "domain": "heartlung.ai",
+      "company_name": "HeartLung Corp.",
+      "linkedin_url": "https://www.linkedin.com/company/heartlung",
+      "known_fda_device": "AI-CVD cardiovascular CT screening platform",
+      "known_fda_date": "Jan 12, 2026"
+    },
+    {
+      "domain": "alivecor.com",
+      "company_name": "AliveCor",
+      "linkedin_url": "https://www.linkedin.com/company/alivecor",
+      "known_fda_device": "Kardia 12L ECG - 39 cardiac determinations",
+      "known_fda_date": "Jan 13, 2026"
+    },
+    {
+      "domain": "accurkardia.com",
+      "company_name": "AccurKardia",
+      "linkedin_url": "https://www.linkedin.com/company/accurkardia",
+      "known_fda_device": "AccurECG 2.0 - AI ECG interpretation",
+      "known_fda_date": "Jan 8, 2026"
+    },
+    {
+      "domain": "ultrasight.com",
+      "company_name": "UltraSight",
+      "linkedin_url": "https://www.linkedin.com/company/ultrasightai",
+      "known_fda_device": "AI-guided cardiac echo platform expansion",
+      "known_fda_date": "Jan 6, 2026"
+    },
+    {
+      "domain": "neosomainc.com",
+      "company_name": "Neosoma Inc.",
+      "linkedin_url": "https://www.linkedin.com/company/neosoma-inc",
+      "known_fda_device": "Brain Mets - AI brain metastases MRI analysis",
+      "known_fda_date": "Dec 23, 2025"
+    }
+  ],
+  "expected_behavior": {
+    "fda_510k_detected": "Should be true for all (known FDA clearances)",
+    "ml_hiring_detected": "Unknown - Claygent should research",
+    "combined_score": "high if both signals, medium if FDA only"
+  }
+}
